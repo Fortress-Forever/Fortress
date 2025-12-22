@@ -1,0 +1,8 @@
+[
+  "0x742d35Cc6634C0532925a3b8D7aB36d7f8C3e5e6",  // Stake.com example ETH hot wallet
+  "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh", // BC.Game BTC example
+  "0x28c6c06298d514db089934071355e5743bf21d60",  // Binance deposit example (often used for gambling ramps)
+  "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy",         // Another known casino BTC
+  "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",  // Common UNI-related gambling contract
+  "0xdac17f958d2ee523a2206206994597c13d831ec7"   // USDT contract often linked to offshore sites
+]
